@@ -1,0 +1,336 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.4",
+  "serialNumber" : "urn:uuid:5b55fd88-4166-44cb-be05-1002423bf463",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-22T19:30:59Z",
+    "tools" : [
+      {
+        "vendor" : "OWASP Foundation",
+        "name" : "CycloneDX Maven plugin",
+        "version" : "2.7.9",
+        "hashes" : [
+          {
+            "alg" : "MD5",
+            "content" : "8e595cdb67f17e4b41e046456970591d"
+          },
+          {
+            "alg" : "SHA-1",
+            "content" : "69e8ca804520d09ce4657e7235bae84d01cbffa6"
+          },
+          {
+            "alg" : "SHA-256",
+            "content" : "aa09074fe5aa403c008cd4fc7ef8ce41cd244489337f16b3e91a3914158a4db8"
+          },
+          {
+            "alg" : "SHA-512",
+            "content" : "1488a8112da8e675813d7585f57c5efb178aed32901118186ee12d0e4ae3d19c53774c7f860bf70d17d70f050119b69443a2637cf641675b4b5d9cdcdd69b89b"
+          },
+          {
+            "alg" : "SHA-384",
+            "content" : "b097295dfbf10887abc6eec58d4d0822cde5a73d1f5c1cf183a57bf569016ad5ced9d34efae3e574d82bb62837540c6c"
+          },
+          {
+            "alg" : "SHA3-384",
+            "content" : "289f9520bd73a2031276248a6ef8f0891c691062c2d1ea86a2bc9ea8db2c52377d92a53be9957179e71aee3deda26a8c"
+          },
+          {
+            "alg" : "SHA3-256",
+            "content" : "32b50a7efe5d491a4039c0017eca3cf49d98b55fc66d06b3dd06209487323474"
+          },
+          {
+            "alg" : "SHA3-512",
+            "content" : "1daf813da53e5d5cda4d0302ff3a5e388aa45d96ebe6dcbe240f35d33f14b1e6390f6bbe7f21f3ed8cf96ebd9f5516a08b18487b7339715109c81cebfc1563df"
+          }
+        ]
+      }
+    ],
+    "component" : {
+      "group" : "org.tamacat",
+      "name" : "tamacat-httpd",
+      "version" : "1.7.0-b20261224",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261224?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://tamacat.org/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/tamacat/tamacat-httpd"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261224?type=jar"
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeAggregateBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime,system"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "group" : "org.tamacat",
+      "name" : "tomcat-secure-embed",
+      "version" : "11.0.30-1",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "dd1c2f33c960af5af851ef9f4e55f096"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "c8dff3315ea48f1fab6e48e67421b89e39179baf"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "d4b745575918a501dc691d4053199e4af8c68ea5a7223475d4de72581667a835"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "a1f20f1e1952c9bc3c1dffb45cdfc0dde5b17cf9715d3248952f0bd9d5491e6239f67e06f78ea49f0c4b132b12a22da6ffacdb85434837bc88056149d1c58075"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "fff8ee3464ded89daa13170e827f1c2b099aacadca4b4ce414e0c5c41f838992f9fdbdcb355b35cc9c67212e29edcb1a"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "8761dfff113937ede4751b6a3d42b9e35871a5f452871de1fed0ea649bbbd1e4353d24fd9740bdf084d452b63579ca83"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "a544b1e9dfeb07907fc2bbe1356dc5abd56bc0ca3614dc2bfba960715be15528"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0f23e4b722a510e43a3ca678ca40c2d3ff85f24867315b393da124abdfb34258bacfa98976fdbe9e1ee2c14b48dd09d8e769db12a528ec178f3d74b88cfbe29c"
+        }
+      ],
+      "purl" : "pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar",
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar"
+    },
+    {
+      "publisher" : "Eclipse Foundation",
+      "group" : "org.eclipse.jdt",
+      "name" : "ecj",
+      "version" : "3.46.100",
+      "description" : "Eclipse Compiler for Java(TM)",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "56b7091e6cf1fb7af9429e3fd7a89858"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "a06c482cdb8601a94328aae668c7236e3818fbe9"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "74c93172475fee0cd4e6eefb44233516dd40525642da35d009146d97ea598229"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "080bb403adb3b88b5b5f382388922425de5274f7729f0a94702f0e2a516c7d13c6740faab1cb20786b1dda0c5da933aa9b842f7c64867414ff75fa668ea06b09"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "58eee5dd11139f27349c6bcd4b8518e89023994c9d16170cdfbf62e4f22ef2925217a9ea4abeac666169b14bf312d6c9"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "d681c6c089cad084a70f11bd007405f0f038c59222746e40bb4f27ba56d50c780181f3bbe3607766bcc008e49eccf407"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "527ce6b32a2b161baf620fc60709a3ae8b350b610695dd964258ce2186e42b97"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0c61defd0fd8095c2c52229acda348e966d7c390fef8af44ab49a9ed6d198f980154e710140cbbec7b9a04c9afaad8d697809be952090bf84615819f97453df3"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0",
+            "url" : "https://www.eclipse.org/legal/epl-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/eclipse-jdt/eclipse.jdt.core/"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/eclipse-jdt/eclipse.jdt.core/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/eclipse-jdt/eclipse.jdt.core/tree/8634087ceb99426b43565db17d8c1456d9e4d782/org.eclipse.jdt.core.compiler.batch"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar"
+    },
+    {
+      "publisher" : "QOS.ch",
+      "group" : "org.slf4j",
+      "name" : "slf4j-api",
+      "version" : "2.0.20",
+      "description" : "The slf4j API",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "a7a6798aa78b29152479f89565f57446"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "6abf6218c2558a0059f35cecc24db3ef1552dbccdfb8f32d6c9d1d8b11fd545405e04e79673219d19e17b99ca6a2a3da7d92006bcaedaa15646bf07737115d17"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "26e4fcbbda8d1037d722e04af82efacf58e28ab93b002921eadb426387c61031d80c9574f45f6a42b423b550424b9323"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "2fbe14046e3b0ffc759d8fd91cccd6913174de77085e294a10375fc453427c040b4a0b4c3d003cc1cee8263013513f31"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "3514a97b9dbec95fe329f277628bc4b2c542c5ec33727aa781d590d5dcfad3d9"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0dcb60d4abbe2b2474585b0512d3c83c993e79872dfb49ae1880468cb875898e1eeb71d05e7537ad057f8ca666007aa85c0f51d4e272432cd30e320c0710908e"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT",
+            "url" : "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://www.slf4j.org"
+        },
+        {
+          "type" : "distribution",
+          "url" : "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/qos-ch/slf4j/slf4j-parent/slf4j-api"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"
+    },
+    {
+      "group" : "org.tamacat",
+      "name" : "tamacat-logging",
+      "version" : "1.0.0",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "a00450f7f732cc4dcf87b0dedca58e45"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "37f66e52a5a679d6c7ef1cb931e6646db4bd8607"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "ad343851298c96bb3033584a78e9e816f3ad73651b05e1e58812f5f08d11cc72"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "01dff21c8645b6878c15a973dbcc40fa4ccce8449a6fae83febdb7a1fd76e82ff97ad0ef02153a592d15881f93ac879577eb808c0f0cacff748eadccec26facc"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "ea171f7901bc81fd0966ebcc890dfbb84cf0644fc2bc509c3ea879c66363854b4b825f8a8852f0a3772e1658d4470585"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "e89b5556ba931c89aea4dc54c4195ee3e1a7f8249eca858182f4f3a6ec29c47bace2caa643d2c51f2ea6ef1022fc44f7"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "599ccf0de2c48ba0b3f6b3d799e20cc5e8514c8bf69ba1eaa06c7fd282713a3b"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "ff3b6add20ac48758e24931de79334a96bf4ab436bb2da476a12e32426621b811c5793b0cb6b793cac70ce4349d442069360b7358551e8298349ee377287004e"
+        }
+      ],
+      "purl" : "pkg:maven/org.tamacat/tamacat-logging@1.0.0?type=jar",
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tamacat/tamacat-logging@1.0.0?type=jar"
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261224?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar",
+        "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+        "pkg:maven/org.tamacat/tamacat-logging@1.0.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.tamacat/tamacat-logging@1.0.0?type=jar",
+      "dependsOn" : [ ]
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.4",
+  "serialNumber" : "urn:uuid:0b2d96bc-cd15-47c9-abe3-4bdb09086bc4",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-22T18:30:28Z",
+    "tools" : [
+      {
+        "vendor" : "OWASP Foundation",
+        "name" : "CycloneDX Maven plugin",
+        "version" : "2.7.9",
+        "hashes" : [
+          {
+            "alg" : "MD5",
+            "content" : "8e595cdb67f17e4b41e046456970591d"
+          },
+          {
+            "alg" : "SHA-1",
+            "content" : "69e8ca804520d09ce4657e7235bae84d01cbffa6"
+          },
+          {
+            "alg" : "SHA-256",
+            "content" : "aa09074fe5aa403c008cd4fc7ef8ce41cd244489337f16b3e91a3914158a4db8"
+          },
+          {
+            "alg" : "SHA-512",
+            "content" : "1488a8112da8e675813d7585f57c5efb178aed32901118186ee12d0e4ae3d19c53774c7f860bf70d17d70f050119b69443a2637cf641675b4b5d9cdcdd69b89b"
+          },
+          {
+            "alg" : "SHA-384",
+            "content" : "b097295dfbf10887abc6eec58d4d0822cde5a73d1f5c1cf183a57bf569016ad5ced9d34efae3e574d82bb62837540c6c"
+          },
+          {
+            "alg" : "SHA3-384",
+            "content" : "289f9520bd73a2031276248a6ef8f0891c691062c2d1ea86a2bc9ea8db2c52377d92a53be9957179e71aee3deda26a8c"
+          },
+          {
+            "alg" : "SHA3-256",
+            "content" : "32b50a7efe5d491a4039c0017eca3cf49d98b55fc66d06b3dd06209487323474"
+          },
+          {
+            "alg" : "SHA3-512",
+            "content" : "1daf813da53e5d5cda4d0302ff3a5e388aa45d96ebe6dcbe240f35d33f14b1e6390f6bbe7f21f3ed8cf96ebd9f5516a08b18487b7339715109c81cebfc1563df"
+          }
+        ]
+      }
+    ],
+    "component" : {
+      "group" : "org.tamacat",
+      "name" : "tamacat-httpd",
+      "version" : "1.7.0-b20261223",
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261223?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://tamacat.org/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/tamacat/tamacat-httpd"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261223?type=jar"
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeAggregateBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime,system"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "group" : "org.tamacat",
+      "name" : "tomcat-secure-embed",
+      "version" : "11.0.30-1",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "dd1c2f33c960af5af851ef9f4e55f096"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "c8dff3315ea48f1fab6e48e67421b89e39179baf"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "d4b745575918a501dc691d4053199e4af8c68ea5a7223475d4de72581667a835"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "a1f20f1e1952c9bc3c1dffb45cdfc0dde5b17cf9715d3248952f0bd9d5491e6239f67e06f78ea49f0c4b132b12a22da6ffacdb85434837bc88056149d1c58075"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "fff8ee3464ded89daa13170e827f1c2b099aacadca4b4ce414e0c5c41f838992f9fdbdcb355b35cc9c67212e29edcb1a"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "8761dfff113937ede4751b6a3d42b9e35871a5f452871de1fed0ea649bbbd1e4353d24fd9740bdf084d452b63579ca83"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "a544b1e9dfeb07907fc2bbe1356dc5abd56bc0ca3614dc2bfba960715be15528"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0f23e4b722a510e43a3ca678ca40c2d3ff85f24867315b393da124abdfb34258bacfa98976fdbe9e1ee2c14b48dd09d8e769db12a528ec178f3d74b88cfbe29c"
+        }
+      ],
+      "purl" : "pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar",
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar"
+    },
+    {
+      "publisher" : "Thymeleaf",
+      "group" : "org.thymeleaf",
+      "name" : "thymeleaf",
+      "version" : "3.1.8.RELEASE",
+      "description" : "Modern server-side Java template engine for both web and standalone environments",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "51a7a3325d0f57a77e8c8d37ce5929c1"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "449597e19363974ce9ceecaeeb66a653e625db2a"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "894e675e52f0774864b1f4b2d15d5bb9a4f5f9abe8ca2f8aad087015b833da96"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "78634a561a66c605dcd7594bb07af26a00fd9790809cce15deb985cebcf8ca59af165dbd966397870332b1b2796467b83de22c2d5536e677db4a837e41893430"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "3a3111b9a4e07401f5f5c584905c146e6dfffa4ebcf7926427f50212a77b287ff0da5e3a8d6b1d750eff1ee4490a3a1f"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "a7b3b89d492c0735d70eb1f32f2937eb567a24a94910c24464da6d2986a32dee511199a236bbca0734dad5ca95589807"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "1973418d25c58f270c30b424638b812e77a1020fbc732ecef55013f42b4ed1f2"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "43bf68df489d0561d11eb734b0ad11f09d128bf8522b759520a5cb26f14421a0c7783519b178eace21d14e57b2fa71260ff579caf4c1595e725c3af3aa932533"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.thymeleaf/thymeleaf@3.1.8.RELEASE?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://www.thymeleaf.org/thymeleaf-lib/thymeleaf"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/thymeleaf/thymeleaf/thymeleaf-lib/thymeleaf"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.thymeleaf/thymeleaf@3.1.8.RELEASE?type=jar"
+    },
+    {
+      "group" : "ognl",
+      "name" : "ognl",
+      "version" : "3.4.18",
+      "description" : "OGNL - Object Graph Navigation Library",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "46b2e0b585726fc16c04cc6541804e55"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "88cb86a07348b0ac749a3356076b9bed6f6c7f19"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "35b66caa77bcd8f02d02ea6cbff7b30d7026fe985a64971aca1cf3fd6edaec43"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "c593d4b74805c81b928d84afeabf12a3a8348c2addeb8fd92cbd33e7bf284419b4407a01bcf5910677d364a89eeae6be54fbec42c602ecf6fd2fcecbc8225725"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "8cfdd637327f3f904752870aeacad94dd07e3378c0829b80dc04cfda5b29ae365c25acadce03c2458a4d8b4a0549e4d1"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "847778ebd807502656485e298ce0a26e171660e498f488a5ba3e53c7a76ecd8510d9c1cb4bb85c6b1f20e12cf44555f2"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "d12bccabdbc1fd7a2b2b7dfd7fb5d47e2beb5b94f55e7ed7250c183bc04f5c14"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "f13f77acd92ebbdd55e9463cf5679bb74bcc074c62c5859fe8c8eda58c074f483d1e95922394a8304929cbac09f49591c37dce0015add6c0bb2957dbeb00ec1a"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/ognl/ognl@3.4.18?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/orphan-oss/ognl/orphan/ognl/"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/orphan-oss/ognl/issues"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/ognl/ognl@3.4.18?type=jar"
+    },
+    {
+      "publisher" : "Unbescape",
+      "group" : "org.unbescape",
+      "name" : "unbescape",
+      "version" : "1.1.8.RELEASE",
+      "description" : "Advanced yet easy-to-use escape/unescape library for Java",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "c5fdc1d90f3ffecc5016713f13116285"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "24ff8ddd9eabd20d15f753f01bc0a44458db85c0"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "b02195dca9c3b83dcc74234f25ed7eedceacf8f75904f984bc54fc4bb0e926d0"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "0d5f1a5fdd7d9bd3bf8237e7ed2490c8e7003d0517453f7da031c1155a63dab39ad4b9e5137b30bdcea626c1b70bf6e76c0f13e6a348364d0538f29dcc3eb5e9"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "a0a41f13f83407896f8bdb2acff7e2d6ff350c3edaf553faf922051b0ab94cc9cc1ec4c71321ba39ad785f5b97694020"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "a07903512667ba99591cdbfe398d53d1513e2beb584e7019777853f2a132762a5c618179e6224ee5a66906e032d5cfa7"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "fafa206526ba1670d742b78f0865f07fddc6bc35a87c5c082707f8dda72e59e0"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "2bd2931fc883ad22dd24be12187ff29723eb8983cbf19e02979d2384ada3ed98259d6048cbe7e2f0cee84dfe4a1df5e949c5e8a3be530d8325c22c7529c4ea24"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.unbescape/unbescape@1.1.8.RELEASE?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://www.unbescape.org"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/unbescape/unbescape"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.unbescape/unbescape@1.1.8.RELEASE?type=jar"
+    },
+    {
+      "publisher" : "Attoparser",
+      "group" : "org.attoparser",
+      "name" : "attoparser",
+      "version" : "2.0.10.RELEASE",
+      "description" : "Powerful, fast and easy to use HTML and XML parser for Java",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "12fe46005fc29cd7b4b0d0488ac8909f"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "acf77e51742a6e15f89fb511322f42041565e6f4"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "8e85ebd7cd6a3e894c8745fe30779943c1d0a6214201f9a053238fc82e9893fa"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "56f3dbd6bf060c54992e0d00b88e812af29a32c972880720da16754ad1b4bad5d40c0683703fadfec5d1a1d44a467dae7985a237bbb2fd63956d5b8965f4c05a"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "f0063e9c568c3748c2c30b6165345ba9d1a27eb45cb87521a7306b2fb60f722dd0ba6934811df0ad29c56fc40444e62f"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "1895edbabcbc7b5f6b439a3eade7e40020bb9e339a442b86cbe94b1f093be751aa66f9bcbf0722e3590deacf5e6baa5e"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "cf636c5bcf3e7bbd44212b6dd0a76f2b5010e93a39ac47d4601cc3cd6148af78"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0b679c9da19fd798d99fb83b29ecd050d456c59ce9d71d0a7a3c3c25f1f82a28b391f964360b4afdd5755c914d02d1a8fc44dff41fabbb57e9e01bef8bdd20ba"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.attoparser/attoparser@2.0.10.RELEASE?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://www.attoparser.org"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/attoparser/attoparser"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.attoparser/attoparser@2.0.10.RELEASE?type=jar"
+    },
+    {
+      "publisher" : "Eclipse Foundation",
+      "group" : "org.eclipse.jdt",
+      "name" : "ecj",
+      "version" : "3.46.100",
+      "description" : "Eclipse Compiler for Java(TM)",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "56b7091e6cf1fb7af9429e3fd7a89858"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "a06c482cdb8601a94328aae668c7236e3818fbe9"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "74c93172475fee0cd4e6eefb44233516dd40525642da35d009146d97ea598229"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "080bb403adb3b88b5b5f382388922425de5274f7729f0a94702f0e2a516c7d13c6740faab1cb20786b1dda0c5da933aa9b842f7c64867414ff75fa668ea06b09"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "58eee5dd11139f27349c6bcd4b8518e89023994c9d16170cdfbf62e4f22ef2925217a9ea4abeac666169b14bf312d6c9"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "d681c6c089cad084a70f11bd007405f0f038c59222746e40bb4f27ba56d50c780181f3bbe3607766bcc008e49eccf407"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "527ce6b32a2b161baf620fc60709a3ae8b350b610695dd964258ce2186e42b97"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0c61defd0fd8095c2c52229acda348e966d7c390fef8af44ab49a9ed6d198f980154e710140cbbec7b9a04c9afaad8d697809be952090bf84615819f97453df3"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0",
+            "url" : "https://www.eclipse.org/legal/epl-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/eclipse-jdt/eclipse.jdt.core/"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/eclipse-jdt/eclipse.jdt.core/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/eclipse-jdt/eclipse.jdt.core/tree/8634087ceb99426b43565db17d8c1456d9e4d782/org.eclipse.jdt.core.compiler.batch"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar"
+    },
+    {
+      "publisher" : "The Apache Software Foundation",
+      "group" : "org.apache.velocity",
+      "name" : "velocity-engine-core",
+      "version" : "2.4.1",
+      "description" : "Apache Velocity is a general purpose template engine.",
+      "scope" : "optional",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "41a3757dc9d701590be703d1f2bd2462"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "0b662837e8006d5c383bd128503ea86ef5b4d361"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "1c19157d1171d560088e485be97c93a7a2f7e9f56e517f0a30273c5c39df6231"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "77150ed775e644be44d9f1ead19a880c8a02cba18dae97aec4ea8f14db04ee795bce35bd2e5314f2e95d40c01441da954327348f91addc9bb8d0cc9f7c00f561"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "87cb5f02de5e137db4426938d783233d274b41786de2f27719e8469e188822911acce66992ae074b22a9ff47c0997c38"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "a6671daa3dc0091fbca6fdcb7d8799adee1c1c5c68de7da0a0f07870bb22ed94fe9a705223bf23e90b7f7f5a4d12a5c4"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "71c8123c1c4bb5fb839e70d229545139b2da58fa3e3d9b09355d355b6f56c595"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "381c65e4a7026fc680fd37ffe53616f93b4dba2dc9cbd98f76c56e3e5a4ea2dbd5fa82e6b10da7df1dd3b1b4017d7a583a2777cef421f04412893b27e6202a22"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0",
+            "url" : "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.apache.velocity/velocity-engine-core@2.4.1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://velocity.apache.org/engine/devel/velocity-engine-core/"
+        },
+        {
+          "type" : "distribution",
+          "url" : "https://repository.apache.org/service/local/staging/deploy/maven2"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://issues.apache.org/jira/browse/VELOCITY"
+        },
+        {
+          "type" : "mailing-list",
+          "url" : "https://lists.apache.org/list.html?general@velocity.apache.org"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://gitbox.apache.org/repos/asf?p=velocity-engine.git/velocity-engine-core"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.apache.velocity/velocity-engine-core@2.4.1?type=jar"
+    },
+    {
+      "publisher" : "The Apache Software Foundation",
+      "group" : "org.apache.commons",
+      "name" : "commons-lang3",
+      "version" : "3.22.0",
+      "description" : "Apache Commons Lang is a package of Java utility classes for the Java lang packages, classes that could be considered standard to justify their existence in java.lang. The code is tested using the latest revision of the JDK for supported LTS releases: 8, 11, 17, 21, and 25. See https://github.com/apache/commons-lang/blob/master/.github/workflows/maven.yml Please ensure your build environment is up-to-date and kindly report any build issues. Starting with Commons Lang 3.9, we target Java 8 and use those features. For advice on upgrading from 2.x to 3.x, see https://commons.apache.org/lang/article3_0.html",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "7e31774c9e2adfe616856c0be006b288"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "fda38d1637719132fa12b5b96ea99958fc7150e7"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "2ea88052c8662bf51874f4159467ba24b040b22dfd54d2596e11936896c76192"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "cb464ed16c44587100bcbd801f77612376c5cd079463357d9add8b2e70314be4c4691537f8f888e040e0f0c96153063aca3b0645e70b26b68b40f32a40ca289b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "193844995941ff3564b537b2f4454945ca06f40d8a87b4250d4db4f9f010ac70878f94d6ee702e32a8553adac4629221"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "f52f2107e59fb9b1ccadb0997d863c8c859d5bedb8b61ac6d6c007ababf00ea1e21ae6c1a8319aa69687919ea248a9ee"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "718728988627e098aa81054c55c50d0d0e25ae21ec83838ff4fd79cc4bb802d9"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "3cb4017d7622e21e8d7df83ea28e040446bea418c757c2b462b86a65f7683e48efb5326c3e0c8a35ba2033d710b3582b4f1414cd0b3b294c6ce700f6ef40303c"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0",
+            "url" : "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.apache.commons/commons-lang3@3.22.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://commons.apache.org/proper/commons-lang/"
+        },
+        {
+          "type" : "build-system",
+          "url" : "https://github.com/apache/commons-lang/actions"
+        },
+        {
+          "type" : "distribution",
+          "url" : "https://repository.apache.org/service/local/staging/deploy/maven2"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://issues.apache.org/jira/browse/LANG"
+        },
+        {
+          "type" : "mailing-list",
+          "url" : "https://mail-archives.apache.org/mod_mbox/commons-user/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://gitbox.apache.org/repos/asf/commons-lang.git"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.apache.commons/commons-lang3@3.22.0?type=jar"
+    },
+    {
+      "publisher" : "QOS.ch",
+      "group" : "org.slf4j",
+      "name" : "slf4j-api",
+      "version" : "2.0.20",
+      "description" : "The slf4j API",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "a7a6798aa78b29152479f89565f57446"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "6abf6218c2558a0059f35cecc24db3ef1552dbccdfb8f32d6c9d1d8b11fd545405e04e79673219d19e17b99ca6a2a3da7d92006bcaedaa15646bf07737115d17"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "26e4fcbbda8d1037d722e04af82efacf58e28ab93b002921eadb426387c61031d80c9574f45f6a42b423b550424b9323"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "2fbe14046e3b0ffc759d8fd91cccd6913174de77085e294a10375fc453427c040b4a0b4c3d003cc1cee8263013513f31"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "3514a97b9dbec95fe329f277628bc4b2c542c5ec33727aa781d590d5dcfad3d9"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0dcb60d4abbe2b2474585b0512d3c83c993e79872dfb49ae1880468cb875898e1eeb71d05e7537ad057f8ca666007aa85c0f51d4e272432cd30e320c0710908e"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT",
+            "url" : "https://opensource.org/licenses/MIT"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://www.slf4j.org"
+        },
+        {
+          "type" : "distribution",
+          "url" : "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/qos-ch/slf4j/slf4j-parent/slf4j-api"
+        }
+      ],
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"
+    },
+    {
+      "group" : "org.tamacat",
+      "name" : "tamacat-logging",
+      "version" : "1.0.0",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "a00450f7f732cc4dcf87b0dedca58e45"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "37f66e52a5a679d6c7ef1cb931e6646db4bd8607"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "ad343851298c96bb3033584a78e9e816f3ad73651b05e1e58812f5f08d11cc72"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "01dff21c8645b6878c15a973dbcc40fa4ccce8449a6fae83febdb7a1fd76e82ff97ad0ef02153a592d15881f93ac879577eb808c0f0cacff748eadccec26facc"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "ea171f7901bc81fd0966ebcc890dfbb84cf0644fc2bc509c3ea879c66363854b4b825f8a8852f0a3772e1658d4470585"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "e89b5556ba931c89aea4dc54c4195ee3e1a7f8249eca858182f4f3a6ec29c47bace2caa643d2c51f2ea6ef1022fc44f7"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "599ccf0de2c48ba0b3f6b3d799e20cc5e8514c8bf69ba1eaa06c7fd282713a3b"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "ff3b6add20ac48758e24931de79334a96bf4ab436bb2da476a12e32426621b811c5793b0cb6b793cac70ce4349d442069360b7358551e8298349ee377287004e"
+        }
+      ],
+      "purl" : "pkg:maven/org.tamacat/tamacat-logging@1.0.0?type=jar",
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tamacat/tamacat-logging@1.0.0?type=jar"
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261223?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar",
+        "pkg:maven/org.thymeleaf/thymeleaf@3.1.8.RELEASE?type=jar",
+        "pkg:maven/org.attoparser/attoparser@2.0.10.RELEASE?type=jar",
+        "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar",
+        "pkg:maven/org.apache.velocity/velocity-engine-core@2.4.1?type=jar",
+        "pkg:maven/org.apache.commons/commons-lang3@3.22.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+        "pkg:maven/org.tamacat/tamacat-logging@1.0.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.thymeleaf/thymeleaf@3.1.8.RELEASE?type=jar",
+      "dependsOn" : [
+        "pkg:maven/ognl/ognl@3.4.18?type=jar",
+        "pkg:maven/org.attoparser/attoparser@2.0.10.RELEASE?type=jar",
+        "pkg:maven/org.unbescape/unbescape@1.1.8.RELEASE?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/ognl/ognl@3.4.18?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.attoparser/attoparser@2.0.10.RELEASE?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.unbescape/unbescape@1.1.8.RELEASE?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.apache.velocity/velocity-engine-core@2.4.1?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.apache.commons/commons-lang3@3.22.0?type=jar",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.apache.commons/commons-lang3@3.22.0?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.tamacat/tamacat-logging@1.0.0?type=jar",
+      "dependsOn" : [ ]
+    }
+  ]
+}

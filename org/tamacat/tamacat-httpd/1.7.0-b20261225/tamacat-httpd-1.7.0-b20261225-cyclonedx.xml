@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom serialNumber="urn:uuid:fa0ce95f-87ff-47e6-91f3-ff9cd2d074e8" version="1" xmlns="http://cyclonedx.org/schema/bom/1.4">
+  <metadata>
+    <timestamp>2026-12-23T12:25:14Z</timestamp>
+    <tools>
+      <tool>
+        <vendor>OWASP Foundation</vendor>
+        <name>CycloneDX Maven plugin</name>
+        <version>2.7.9</version>
+        <hashes>
+          <hash alg="MD5">8e595cdb67f17e4b41e046456970591d</hash>
+          <hash alg="SHA-1">69e8ca804520d09ce4657e7235bae84d01cbffa6</hash>
+          <hash alg="SHA-256">aa09074fe5aa403c008cd4fc7ef8ce41cd244489337f16b3e91a3914158a4db8</hash>
+          <hash alg="SHA-512">1488a8112da8e675813d7585f57c5efb178aed32901118186ee12d0e4ae3d19c53774c7f860bf70d17d70f050119b69443a2637cf641675b4b5d9cdcdd69b89b</hash>
+          <hash alg="SHA-384">b097295dfbf10887abc6eec58d4d0822cde5a73d1f5c1cf183a57bf569016ad5ced9d34efae3e574d82bb62837540c6c</hash>
+          <hash alg="SHA3-384">289f9520bd73a2031276248a6ef8f0891c691062c2d1ea86a2bc9ea8db2c52377d92a53be9957179e71aee3deda26a8c</hash>
+          <hash alg="SHA3-256">32b50a7efe5d491a4039c0017eca3cf49d98b55fc66d06b3dd06209487323474</hash>
+          <hash alg="SHA3-512">1daf813da53e5d5cda4d0302ff3a5e388aa45d96ebe6dcbe240f35d33f14b1e6390f6bbe7f21f3ed8cf96ebd9f5516a08b18487b7339715109c81cebfc1563df</hash>
+        </hashes>
+      </tool>
+    </tools>
+    <component type="library" bom-ref="pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261225?type=jar">
+      <group>org.tamacat</group>
+      <name>tamacat-httpd</name>
+      <version>1.7.0-b20261225</version>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261225?type=jar</purl>
+      <externalReferences><reference type="website"><url>http://tamacat.org/</url></reference><reference type="vcs"><url>https://github.com/tamacat/tamacat-httpd</url></reference></externalReferences>
+    </component>
+    <properties>
+      <property name="maven.goal">makeAggregateBom</property>
+      <property name="maven.scopes">compile,provided,runtime,system</property>
+    </properties>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar">
+      <group>org.tamacat</group>
+      <name>tomcat-secure-embed</name>
+      <version>11.0.30-1</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">dd1c2f33c960af5af851ef9f4e55f096</hash>
+        <hash alg="SHA-1">c8dff3315ea48f1fab6e48e67421b89e39179baf</hash>
+        <hash alg="SHA-256">d4b745575918a501dc691d4053199e4af8c68ea5a7223475d4de72581667a835</hash>
+        <hash alg="SHA-512">a1f20f1e1952c9bc3c1dffb45cdfc0dde5b17cf9715d3248952f0bd9d5491e6239f67e06f78ea49f0c4b132b12a22da6ffacdb85434837bc88056149d1c58075</hash>
+        <hash alg="SHA-384">fff8ee3464ded89daa13170e827f1c2b099aacadca4b4ce414e0c5c41f838992f9fdbdcb355b35cc9c67212e29edcb1a</hash>
+        <hash alg="SHA3-384">8761dfff113937ede4751b6a3d42b9e35871a5f452871de1fed0ea649bbbd1e4353d24fd9740bdf084d452b63579ca83</hash>
+        <hash alg="SHA3-256">a544b1e9dfeb07907fc2bbe1356dc5abd56bc0ca3614dc2bfba960715be15528</hash>
+        <hash alg="SHA3-512">0f23e4b722a510e43a3ca678ca40c2d3ff85f24867315b393da124abdfb34258bacfa98976fdbe9e1ee2c14b48dd09d8e769db12a528ec178f3d74b88cfbe29c</hash>
+      </hashes>
+      <purl>pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar</purl>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>org.eclipse.jdt</group>
+      <name>ecj</name>
+      <version>3.46.100</version>
+      <description>Eclipse Compiler for Java(TM)</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">56b7091e6cf1fb7af9429e3fd7a89858</hash>
+        <hash alg="SHA-1">a06c482cdb8601a94328aae668c7236e3818fbe9</hash>
+        <hash alg="SHA-256">74c93172475fee0cd4e6eefb44233516dd40525642da35d009146d97ea598229</hash>
+        <hash alg="SHA-512">080bb403adb3b88b5b5f382388922425de5274f7729f0a94702f0e2a516c7d13c6740faab1cb20786b1dda0c5da933aa9b842f7c64867414ff75fa668ea06b09</hash>
+        <hash alg="SHA-384">58eee5dd11139f27349c6bcd4b8518e89023994c9d16170cdfbf62e4f22ef2925217a9ea4abeac666169b14bf312d6c9</hash>
+        <hash alg="SHA3-384">d681c6c089cad084a70f11bd007405f0f038c59222746e40bb4f27ba56d50c780181f3bbe3607766bcc008e49eccf407</hash>
+        <hash alg="SHA3-256">527ce6b32a2b161baf620fc60709a3ae8b350b610695dd964258ce2186e42b97</hash>
+        <hash alg="SHA3-512">0c61defd0fd8095c2c52229acda348e966d7c390fef8af44ab49a9ed6d198f980154e710140cbbec7b9a04c9afaad8d697809be952090bf84615819f97453df3</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>EPL-2.0</id>
+          <url>https://www.eclipse.org/legal/epl-2.0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar</purl>
+      <externalReferences><reference type="website"><url>https://github.com/eclipse-jdt/eclipse.jdt.core/</url></reference><reference type="issue-tracker"><url>https://github.com/eclipse-jdt/eclipse.jdt.core/issues</url></reference><reference type="vcs"><url>https://github.com/eclipse-jdt/eclipse.jdt.core/tree/8634087ceb99426b43565db17d8c1456d9e4d782/org.eclipse.jdt.core.compiler.batch</url></reference></externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar">
+      <publisher>QOS.ch</publisher>
+      <group>org.slf4j</group>
+      <name>slf4j-api</name>
+      <version>2.0.20</version>
+      <description>The slf4j API</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">a7a6798aa78b29152479f89565f57446</hash>
+        <hash alg="SHA-1">7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6</hash>
+        <hash alg="SHA-256">7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439</hash>
+        <hash alg="SHA-512">6abf6218c2558a0059f35cecc24db3ef1552dbccdfb8f32d6c9d1d8b11fd545405e04e79673219d19e17b99ca6a2a3da7d92006bcaedaa15646bf07737115d17</hash>
+        <hash alg="SHA-384">26e4fcbbda8d1037d722e04af82efacf58e28ab93b002921eadb426387c61031d80c9574f45f6a42b423b550424b9323</hash>
+        <hash alg="SHA3-384">2fbe14046e3b0ffc759d8fd91cccd6913174de77085e294a10375fc453427c040b4a0b4c3d003cc1cee8263013513f31</hash>
+        <hash alg="SHA3-256">3514a97b9dbec95fe329f277628bc4b2c542c5ec33727aa781d590d5dcfad3d9</hash>
+        <hash alg="SHA3-512">0dcb60d4abbe2b2474585b0512d3c83c993e79872dfb49ae1880468cb875898e1eeb71d05e7537ad057f8ca666007aa85c0f51d4e272432cd30e320c0710908e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+          <url>https://opensource.org/licenses/MIT</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar</purl>
+      <externalReferences><reference type="website"><url>http://www.slf4j.org</url></reference><reference type="distribution"><url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url></reference><reference type="vcs"><url>https://github.com/qos-ch/slf4j/slf4j-parent/slf4j-api</url></reference></externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.tamacat/tamacat-logging@1.1.0?type=jar">
+      <group>org.tamacat</group>
+      <name>tamacat-logging</name>
+      <version>1.1.0</version>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">e715e2e15088be846a3c99013b8bfc85</hash>
+        <hash alg="SHA-1">fa8fe7f23ee5ef2bc6c0ea7e8ce478cfedf6d370</hash>
+        <hash alg="SHA-256">0ba8b0ab856c5d28d382f307fb239f145cf2905da076c7fbeb81b13500434d27</hash>
+        <hash alg="SHA-512">17e91d638e832998071acec428abeb4db35a8e14e1a1b144846b678ce6afcb28a1467ee5c667588c182daf8a2b1b1737e8c267d1abb08d79c014539b9df5870e</hash>
+        <hash alg="SHA-384">566849a700729d466f6b8c09b677d1e43f0b9c446b165a6f6fbde4bff691dc138dd0cfc9503527b22e36036af9598464</hash>
+        <hash alg="SHA3-384">f2428dac8e3b61f6bd6e9528714895c1d3a24a97eed534ad93d8826d985059ec971d7007160f756c8aefc6672c56bbb7</hash>
+        <hash alg="SHA3-256">d3b500af7515c359d175c0df5d8577417919eef790b137cefea18be3ab203fdf</hash>
+        <hash alg="SHA3-512">6eec55bdbca8fac6da74bd2f809aea27056dde4908aef25e6b67ddb096cfc5e2c7e5d444e72d9fc16a293d36ac44c31734d46dae8e742e754a18c5d348cd5457</hash>
+      </hashes>
+      <purl>pkg:maven/org.tamacat/tamacat-logging@1.1.0?type=jar</purl>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:maven/org.tamacat/tamacat-httpd@1.7.0-b20261225?type=jar">
+      <dependency ref="pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar"/>
+      <dependency ref="pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar"/>
+      <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"/>
+      <dependency ref="pkg:maven/org.tamacat/tamacat-logging@1.1.0?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.tamacat/tomcat-secure-embed@11.0.30-1?type=jar">
+      <dependency ref="pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.eclipse.jdt/ecj@3.46.100?type=jar"/>
+    <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"/>
+    <dependency ref="pkg:maven/org.tamacat/tamacat-logging@1.1.0?type=jar"/>
+  </dependencies>
+</bom>
